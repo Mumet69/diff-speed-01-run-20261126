@@ -2,7 +2,7 @@
 
 [![make.fun](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
 [![make.fun rank](https://make.fun/badge/diff-speed-01-run-20261126/Mumet69/diff-speed-01-run-20261126/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
-[![make.fun reward](https://make.fun/badge/diff-speed-01-run-20261126/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![make.fun reward](https://make.fun/badge/diff-speed-01-run-20261126/Mumet69/diff-speed-01-run-20261126/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
 
 A fast, byte-exact reimplementation of makefun-diff 1.0.0's patch format,
 written from the competition spec. For each `{ old, new }` case it returns
